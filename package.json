@@ -1,0 +1,26 @@
+{
+  "name": "HexEmpireAI",
+  "version": "1.0.0",
+  "description": "Hex Empire AI Battle",
+  "main": "server.js",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "http": "^0.0.1-security",
+    "serve-static": "^2.2.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuelyuan/HexEmpireAI.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/samuelyuan/HexEmpireAI/issues"
+  },
+  "homepage": "https://github.com/samuelyuan/HexEmpireAI#readme"
+}
