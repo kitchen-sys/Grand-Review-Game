@@ -581,3 +581,227 @@ body {
   }
 }
 
+/* ========== Game Overlays (Faction Select, Quiz, etc.) ========== */
+
+.game-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.overlay-card {
+  background: #1a1a2e;
+  border: 2px solid #444;
+  border-radius: 16px;
+  padding: 2rem 2.5rem;
+  max-width: 550px;
+  width: 90%;
+  text-align: center;
+  color: #f0f0f0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+.overlay-title {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.overlay-subtitle {
+  font-size: 1rem;
+  color: #aaa;
+  margin-bottom: 1.5rem;
+}
+
+/* Faction Select */
+.faction-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.faction-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem 1rem;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  min-height: 90px;
+}
+
+.faction-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.15);
+}
+
+.faction-btn:active {
+  transform: scale(0.97);
+}
+
+.faction-icon {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.faction-name {
+  font-size: 1.1rem;
+}
+
+.faction-red {
+  background: rgba(200, 50, 50, 0.8);
+  border-color: #c83232;
+}
+.faction-red:hover { border-color: #ff5555; }
+
+.faction-violet {
+  background: rgba(130, 50, 180, 0.8);
+  border-color: #8232b4;
+}
+.faction-violet:hover { border-color: #b050f0; }
+
+.faction-blue {
+  background: rgba(50, 100, 200, 0.8);
+  border-color: #3264c8;
+}
+.faction-blue:hover { border-color: #5588ff; }
+
+.faction-green {
+  background: rgba(40, 140, 50, 0.8);
+  border-color: #288c32;
+}
+.faction-green:hover { border-color: #44cc55; }
+
+/* Buff HUD */
+.buff-hud {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  font-size: 0.85rem;
+  z-index: 100;
+  min-width: 140px;
+}
+
+.buff-hud .buff-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.2rem 0;
+}
+
+.buff-positive { color: #44cc55; }
+.buff-negative { color: #ff5555; }
+.buff-neutral { color: #aaa; }
+
+/* Quiz Overlay Styles (Phase 3+) */
+.quiz-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 9998;
+}
+
+.quiz-card {
+  background: #1a1a2e;
+  border: 2px solid #444;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 600px;
+  width: 90%;
+  color: #f0f0f0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.quiz-question {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.quiz-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.quiz-choice-btn {
+  display: block;
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  border: 2px solid #555;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #f0f0f0;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  min-height: 48px;
+}
+
+.quiz-choice-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #888;
+}
+
+.quiz-choice-btn:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+.quiz-choice-btn.correct {
+  border-color: #44cc55;
+  background: rgba(68, 204, 85, 0.2);
+}
+
+.quiz-choice-btn.incorrect {
+  border-color: #ff5555;
+  background: rgba(255, 85, 85, 0.2);
+}
+
+.quiz-explanation {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #ccc;
+}
+
+.quiz-progress {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-score {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.quiz-score.score-high { color: #44cc55; }
+.quiz-score.score-mid { color: #ffaa33; }
+.quiz-score.score-low { color: #ff5555; }
+

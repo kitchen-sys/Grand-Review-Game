@@ -8,6 +8,7 @@ class Game {
     this.mapRender = new MapRender();
     this.images = this.prepareImages();
     this.turns = 0;
+    this.state = 'LOADING'; // LOADING | PLAYING | QUIZ_PENDING | QUIZ_ACTIVE | BUFF_APPLYING | ENDED
     this.statistics = new Statistics();
     this.replay = new Replay();
   }

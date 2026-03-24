@@ -111,6 +111,48 @@
 
   </div>
 
+  <!-- Faction Select Overlay -->
+  <div id="factionSelectOverlay" class="game-overlay" style="display: none;">
+    <div class="overlay-card">
+      <h2 class="overlay-title">Choose Your Faction</h2>
+      <p class="overlay-subtitle">Pick a faction to support. Answer quiz questions to power them up!</p>
+      <div class="faction-grid">
+        <button class="faction-btn faction-red" data-faction="0">
+          <span class="faction-icon">&#9876;</span>
+          <span class="faction-name">Redosia</span>
+        </button>
+        <button class="faction-btn faction-violet" data-faction="1">
+          <span class="faction-icon">&#9876;</span>
+          <span class="faction-name">Violetnam</span>
+        </button>
+        <button class="faction-btn faction-blue" data-faction="2">
+          <span class="faction-icon">&#9876;</span>
+          <span class="faction-name">Bluegaria</span>
+        </button>
+        <button class="faction-btn faction-green" data-faction="3">
+          <span class="faction-icon">&#9876;</span>
+          <span class="faction-name">Greenland</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz Placeholder Modal (Phase 2 — replaced by QuizOverlay in Phase 3) -->
+  <div id="quizPlaceholderModal" class="game-overlay" style="display: none;">
+    <div class="overlay-card">
+      <h2 class="overlay-title">Knowledge Check!</h2>
+      <p class="overlay-subtitle">Turn <span id="quizTurnDisplay">0</span> — Answer 3 questions to power up your faction.</p>
+      <p style="color: #888; font-style: italic;">(Quiz system coming in Phase 3)</p>
+      <button id="quizContinueBtn" class="btn btn-success btn-lg" style="margin-top: 1rem;">Continue</button>
+    </div>
+  </div>
+
+  <!-- Quiz Overlay Container (used by QuizOverlay.js in Phase 3+) -->
+  <div id="quizOverlayContainer" class="game-overlay" style="display: none;"></div>
+
+  <!-- Buff Indicator HUD (used by BuffSystem.js in Phase 4+) -->
+  <div id="buffIndicator" class="buff-hud" style="display: none;"></div>
+
   <script src="/game/Main.js" type="module"></script>
 </body>
 
